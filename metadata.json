@@ -1,0 +1,7 @@
+{
+  "name": "VoiceAuth AI",
+  "description": "An AI-powered voice authenticity detector capable of analyzing audio samples in multiple languages to distinguish between human speech and AI-generated deepfakes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
